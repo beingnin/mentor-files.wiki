@@ -70,5 +70,5 @@ These two approaches behaves same for any types of parameter used in javascript.
 
 [Learn More](#)
 
-[Truthy and falsy](http://adripofjavascript.com/blog/drips/truthy-and-falsy-values-in-javascript.html)
-[Short Circuiting Evaluations](https://codeburst.io/javascript-what-is-short-circuit-evaluation-ff22b2f5608c)
+* [Truthy and falsy](http://adripofjavascript.com/blog/drips/truthy-and-falsy-values-in-javascript.html)
+* [Short Circuiting Evaluations](https://codeburst.io/javascript-what-is-short-circuit-evaluation-ff22b2f5608c)
