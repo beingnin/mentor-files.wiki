@@ -48,7 +48,7 @@ document.getElementById('clickbtn').addEventListener('click', function(e) {
   document.getElementById('label').innerText = 'Text from me';
 });
 ```
-**1. *Using stopImmediatePropagation() method (jquery)***
+**2. *Using stopImmediatePropagation() method (jquery)***
 
 ```javascript
 $('#clickbtn').click(function(e)
