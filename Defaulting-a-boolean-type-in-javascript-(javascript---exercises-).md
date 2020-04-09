@@ -62,13 +62,36 @@ displaybool('random string') // returns false
 displaybool(123) // returns false
 displaybool([]) // returns false
 ```
-This logic is simple and concise. Moreover an one-liner. Since javascript is a weakly typed language, this statement explicitly checks whether the received parameter is of the type `boolean`. If its not then it will assign `a` with false. If it is a boolean , then it reassign `a` with the exact value it holds
+Since javascript is a weakly typed language, this statement explicitly checks whether the received parameter is of the type `boolean`. If its not then it will assign `a` with false. If it is a boolean , then it reassign `a` with the exact value it holds
+
+**3. *Type checking with Triple equals***
+
+```javascript
+function displaybool(a)
+{    
+    a= a === true;//The three equality operators are vital since it checks the datatype implicitly
+    return a;
+}
+```
+
+**Test Cases**
+```javascript
+displaybool() // returns false
+displaybool(true) // returns true
+displaybool(false) // returns false
+displaybool('random string') // returns false
+displaybool(123) // returns false
+displaybool([]) // returns false
+```
+
+If the previous solution used explicit type checking, this one relied on implicit type checking. The only difference between them is the simplicity it offers. I suggest you use this one in every aforementioned scenarios
 
 [Conclusion](#)
 
-These two approaches behaves same for any types of parameter used in javascript.You can safely use the first solution when there is no parameter supplied or you are sure the parameter will be of the expected type. In all other cases you are required to use the latter
+These three approaches behaves same for any types of parameter used in javascript. You can safely use the first solution when there is no parameter supplied or you are sure the parameter will be of the expected type. In all other cases you are required to use the latter
 
 [Learn More](#)
 
 * [Truthy and falsy](http://adripofjavascript.com/blog/drips/truthy-and-falsy-values-in-javascript.html)
 * [Short Circuiting Evaluations](https://codeburst.io/javascript-what-is-short-circuit-evaluation-ff22b2f5608c)
+* [Strict Equality Comparison](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Equality_comparisons_and_sameness)
