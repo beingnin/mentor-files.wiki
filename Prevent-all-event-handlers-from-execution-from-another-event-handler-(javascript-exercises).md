@@ -58,7 +58,7 @@ $('#clickbtn').click(function(e)
 })
 ```
 
-What we did is we stopped all events which are ready to fire after the current event. So every click event which are registered to the button will not fired anymore. Please note that `stopImmediatePropagation()` cannot stop any events which are registered before the current event. But in this case this will work perfectly fine
+What we did is that we stopped all events which are waiting ready to fire after the current event. So every click event which are registered to the button will not be fired anymore. Please note that `stopImmediatePropagation()` cannot stop any events which are registered before the current event. But in this case this will work perfectly fine
 
 Note:- As a solution to this problem, some try to remove the event handlers from button's click once after the current event is fired. But the problem is, this will remove all the events including the current one, i.e: button click will work only once
 
