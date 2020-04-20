@@ -73,5 +73,25 @@ For implementing a singleton pattern, we first remove all the public constructor
 
 In the above implementation we cannot create an object of boss using `new` keyword since there is no public constructor available. The next option to create a boss is by using the `GetInstance` method which expects the name and age of the boss. For the first time `GetInstance` is called, it will check whether the `_instance` is null or not. Since it is the first time it will be null and a new object of Boss will be created(_using the private constructor_) with the given name and age and will be saved to `_instance` and returned. For the subsequent call to `GetInstance`, no object will be created but the object stored in the `_instance` will be returned. In other words, the object of boss can be created only once.
 
+[Test cases](#)
+
+```C#
+		var member1 = new Member("alex", 30);		
+		Console.WriteLine("Member named "+member1.Name+" created");//Member named alex created
+		
+		var member2 = new Member("john", 27);
+		Console.WriteLine("Member named "+member2.Name+" created");//Member named john created
+		
+		
+		var boss1= Boss.CreateBoss("Vito Andolini",63);
+		Console.WriteLine("Boss name : "+boss1.Name); //Boss name: Vito Andolini
+		
+		var boss2= Boss.CreateBoss("Sasi Tharoor",55);
+		Console.WriteLine("Boss name : "+boss2.Name); //Boss name: Vito Andolini
+		
+		var boss3= Boss.CreateBoss("Pinarayi Vijayan",60);
+		Console.WriteLine("Boss name : "+boss3.Name); //Boss name: Vito Andolini
+```
+
 **Note:** This code doesn't account to thread safety at all. For thread safety, you need to implement lock mechanism in addition to the above
 
